@@ -938,13 +938,22 @@ export default function CinematicLanding() {
           <a className="transition-colors hover:text-zinc-900" href="#contacto">
             Contacto
           </a>
+          <a className="transition-colors hover:text-zinc-900" href="/app/login">
+            Acceso
+          </a>
         </nav>
 
         <a
           href="#contacto"
-          className="inline-flex h-10 items-center justify-center rounded-full border border-black/10 bg-white/60 px-4 text-sm font-medium text-zinc-900 backdrop-blur transition-colors hover:bg-white"
+          className="inline-flex h-12 items-center justify-center rounded-full bg-zinc-900 px-6 text-sm font-semibold text-zinc-50 transition-colors hover:bg-zinc-800"
         >
           Agenda una llamada
+        </a>
+        <a
+          href="/app/login"
+          className="ml-3 hidden h-12 items-center justify-center rounded-full border border-black/10 bg-white/60 px-6 text-sm font-semibold text-zinc-900 backdrop-blur transition-colors hover:bg-white md:inline-flex"
+        >
+          Clientes / Admin
         </a>
       </header>
 
