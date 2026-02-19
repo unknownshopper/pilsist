@@ -1,0 +1,16 @@
+{
+  "files.exclude": {
+    "**/.next/**": true,
+    "**/out/**": true
+  },
+  "search.exclude": {
+    "**/.next/**": true,
+    "**/out/**": true
+  },
+  "files.watcherExclude": {
+    "**/.next/**": true,
+    "**/out/**": true
+  },
+  "html.validate.scripts": false,
+  "css.lint.unknownAtRules": "ignore"
+}
